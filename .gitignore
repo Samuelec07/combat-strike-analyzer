@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Videos, CSV-Ausgaben und Modellgewichte
+kampf.mp4
+output_ml_analyzed.mp4
+hit_features.csv
+*.mp4
+*.avi
+*.pt
+*.joblib
+
+# IDE / System
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
